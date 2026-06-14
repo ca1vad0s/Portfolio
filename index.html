@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyrus Branden Quiliza | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Segoe UI, sans-serif;
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #fff;
+    margin-bottom:20px;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:15px;
+    background:#fff;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:#1e3a8a;
+    font-weight:600;
+}
+
+nav a:hover{ color:#0f172a; }
+
+/* LAYOUT */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+/* SECTIONS */
+.section{
+    background:#fff;
+    padding:30px;
+    margin-bottom:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    animation:fade 1s ease;
+}
+
+.section h2{
+    color:#1e3a8a;
+    margin-bottom:15px;
+    padding-bottom:10px;
+    border-bottom:2px solid #e5e7eb;
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skill{
+    background:#1e3a8a;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+/* PROJECTS */
+.project{ margin-bottom:20px; }
+.project h3{ color:#0f172a; margin-bottom:8px; }
+
+/* CONTACT */
+.contact-info p{ margin-bottom:10px; }
+
+.btn{
+    margin-top:15px;
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#1e3a8a;
+    color:#fff;
+}
+
+.btn:hover{ background:#0f172a; }
+
+/* FOOTER */
+footer{
+    text-align:center;
+    background:#0f172a;
+    color:#fff;
+    padding:25px;
+    margin-top:30px;
+}
+
+/* ANIMATION */
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    header h1{ font-size:2rem; }
+    .profile-img{ width:150px; height:150px; }
+    nav{ flex-wrap:wrap; gap:15px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="profile.jpg" class="profile-img">
+    <h1>Cyrus Branden Quiliza</h1>
+    <p>BSIT 2-1 | Portfolio</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <section class="section" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am Cyrus Branden Quiliza, a second-year BSIT student from BSIT 2-1.
+            This portfolio summarizes my background, skills, and projects.
+        </p>
+    </section>
+
+    <section class="section" id="education">
+        <h2>Education</h2>
+        <p><strong>Bachelor of Science in Information Technology</strong></p>
+    </section>
+
+    <section class="section" id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Java</div>
+            <div class="skill">JavaScript</div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A responsive portfolio built with HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="project">
+            <h3>Academic Activities</h3>
+            <p>Programming, documentation, and system design activities.</p>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Information</h2>
+
+        <div class="contact-info">
+            <p><strong>Name:</strong> Cyrus Branden Quiliza</p>
+            <p><strong>Section:</strong> BSIT 2-1</p>
+            <p><strong>Phone:</strong> 09959587402</p>
+            <p><strong>Email:</strong> cyrusquiliza@gmail.com</p>
+        </div>
+
+        <button class="btn" onclick="showMessage()">Contact Me</button>
+    </section>
+
+</div>
+
+<footer>
+    © Object-Oriented Programming - Sir Erwin Acorda. All Rights Reserved.
+</footer>
+
+<script>
+function showMessage(){
+    alert("Thank you for visiting my portfolio!");
+}
+</script>
+
+</body>
+</html>
